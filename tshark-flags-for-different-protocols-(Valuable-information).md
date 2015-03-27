@@ -21,3 +21,7 @@ dns.qry.name = Visited website
 
 http.request.full_uri = http://www.dell.com//
 http.referer = http://www.lemonde.fr/international/article/2015/03/06/l-etat-islamique-saccage-des-ruines-d-une-cite-historique-en-irak_4588449_3210.html
+
+
+Text html : 
+filter : data-text-lines 
