@@ -25,3 +25,5 @@ http.referer = http://www.lemonde.fr/international/article/2015/03/06/l-etat-isl
 
 Text html : 
 filter : data-text-lines 
+
+tshark -r aerius.pcap -2 -T fields -R http -e text
